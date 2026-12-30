@@ -21,8 +21,8 @@ A web-based editor for 3D motion graphics that exports to video.
 - [ ] Preset scene library
 - [ ] Batch export queue
 - [ ] Shareable project links
-- Keyframe animation for objects, cameras, and lighting
-- Server-side rendering and export to MP4 or GIF
+- [ ] Keyframe animation for objects, cameras, and lighting
+- [ ] Server-side rendering and export to MP4 or GIF
 
 ## License
 MIT
