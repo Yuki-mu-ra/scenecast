@@ -1,5 +1,3 @@
-# scenecast
-Web-based 3D motion graphics editor with video export, built on Three.js.
 # SceneCast
 
 A web-based editor for 3D motion graphics that exports to video.
